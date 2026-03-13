@@ -1,0 +1,122 @@
+[
+  {
+    "drug1": "Augmentin / Curam / Flumox",
+    "drug2": "Glucophage / Janumet",
+    "risk": "Moderate",
+    "effect": "Antibiotics may alter blood glucose levels; monitoring is required."
+  },
+  {
+    "drug1": "Brufen / Cataflam / Voltaren",
+    "drug2": "Plavix",
+    "risk": "High",
+    "effect": "Increased risk of gastrointestinal bleeding and hemorrhage."
+  },
+  {
+    "drug1": "Brufen / Cataflam / Voltaren",
+    "drug2": "Concor / Exforge / Capoten",
+    "risk": "Moderate",
+    "effect": "NSAIDs can reduce the effectiveness of blood pressure medications."
+  },
+  {
+    "drug1": "Brufen / Cataflam / Voltaren",
+    "drug2": "Lasix",
+    "risk": "Moderate",
+    "effect": "NSAIDs can reduce the diuretic effect and increase kidney toxicity risk."
+  },
+  {
+    "drug1": "Ciprofar / Tavanic",
+    "drug2": "Glucophage / Amaryl",
+    "risk": "Moderate",
+    "effect": "Quinolones can cause severe hypoglycemia or hyperglycemia."
+  },
+  {
+    "drug1": "Ciprofar / Tavanic",
+    "drug2": "Gaviscon / Antacids",
+    "risk": "High",
+    "effect": "Antacids significantly reduce the absorption of quinolone antibiotics."
+  },
+  {
+    "drug1": "Controloc / Nexium",
+    "drug2": "Plavix",
+    "risk": "Moderate",
+    "effect": "PPIs (especially Omeprazole/Esomeprazole) may reduce Plavix's anti-clotting effect."
+  },
+  {
+    "drug1": "Lipitor / Crestor",
+    "drug2": "Zithrone (Azithromycin)",
+    "risk": "Moderate",
+    "effect": "Increased risk of muscle toxicity (rhabdomyolysis)."
+  },
+  {
+    "drug1": "Concor (Bisoprolol)",
+    "drug2": "Ventolin / Foradil",
+    "risk": "High",
+    "effect": "Beta-blockers can block the effect of asthma inhalers and cause bronchospasm."
+  },
+  {
+    "drug1": "Glucophage",
+    "drug2": "Lasix / Natrilix",
+    "risk": "Moderate",
+    "effect": "Diuretics can increase blood sugar levels, counteracting Metformin."
+  },
+  {
+    "drug1": "Euthyrox",
+    "drug2": "Gaviscon / Antacids",
+    "risk": "High",
+    "effect": "Calcium/Magnesium in antacids prevents Euthyrox absorption. Take 4 hours apart."
+  },
+  {
+    "drug1": "Amaryl / Diamicron",
+    "drug2": "Brufen / NSAIDs",
+    "risk": "Moderate",
+    "effect": "NSAIDs may enhance the blood sugar lowering effect of sulfonylureas."
+  },
+  {
+    "drug1": "Plavix",
+    "drug2": "Voltaren / Cataflam",
+    "risk": "High",
+    "effect": "Synergistic effect on bleeding risk, especially in the stomach."
+  },
+  {
+    "drug1": "Ciprofar / Tavanic",
+    "drug2": "Neurontin",
+    "risk": "Moderate",
+    "effect": "Potential for increased CNS side effects like dizziness or seizures."
+  },
+  {
+    "drug1": "Flagyl",
+    "drug2": "Alcohol (Beverages/Mouthwash)",
+    "risk": "High",
+    "effect": "Disulfiram-like reaction (severe vomiting, flushing, fast heartbeat)."
+  },
+  {
+    "drug1": "Zestril / Capoten",
+    "drug2": "Atacand / Aprovel",
+    "risk": "High",
+    "effect": "Dual blockade of RAAS increases risk of kidney failure and high potassium."
+  },
+  {
+    "drug1": "Lasix",
+    "drug2": "Gentamicin / Amikacin",
+    "risk": "High",
+    "effect": "Significantly increased risk of hearing loss and kidney damage."
+  },
+  {
+    "drug1": "Janumet",
+    "drug2": "Contrast Media (X-ray dye)",
+    "risk": "High",
+    "effect": "Risk of lactic acidosis. Metformin must be stopped 48h before/after contrast."
+  },
+  {
+    "drug1": "Augmentin",
+    "drug2": "Birth Control Pills",
+    "risk": "Moderate",
+    "effect": "Antibiotics may slightly reduce the effectiveness of oral contraceptives."
+  },
+  {
+    "drug1": "Lipitor",
+    "drug2": "Grapefruit Juice",
+    "risk": "Moderate",
+    "effect": "Grapefruit increases Lipitor levels in blood, increasing muscle pain risk."
+  }
+]

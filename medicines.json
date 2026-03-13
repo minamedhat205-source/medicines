@@ -1,0 +1,402 @@
+[
+  {
+    "name": "Glucophage (Metformin)",
+    "category": "Antidiabetic",
+    "usual_dose": "500mg-1000mg twice daily with meals",
+    "max_dose": "2550mg per day",
+    "side_effects": "Nausea, diarrhea, metallic taste, abdominal pain",
+    "warnings": "Lactic acidosis risk, avoid in severe kidney disease (eGFR < 30)"
+  },
+  {
+    "name": "Augmentin (Amoxicillin/Clavulanic acid)",
+    "category": "Antibiotic",
+    "usual_dose": "625mg-1gm twice daily",
+    "max_dose": "2000mg per day",
+    "side_effects": "Diarrhea, nausea, skin rash, oral thrush",
+    "warnings": "Penicillin allergy, liver dysfunction history"
+  },
+  {
+    "name": "Concor (Bisoprolol)",
+    "category": "Antihypertensive (Beta-blocker)",
+    "usual_dose": "2.5mg-5mg once daily",
+    "max_dose": "20mg per day",
+    "side_effects": "Fatigue, cold extremities, slow heart rate, dizziness",
+    "warnings": "Asthma, heart block, do not stop suddenly"
+  },
+  {
+    "name": "Mounjaro (Tirzepatide)",
+    "category": "Antidiabetic / Weight loss",
+    "usual_dose": "2.5mg-5mg once weekly (injection)",
+    "max_dose": "15mg once weekly",
+    "side_effects": "Nausea, vomiting, decreased appetite",
+    "warnings": "Pancreatitis history, thyroid C-cell tumors risk"
+  },
+  {
+    "name": "Panadol (Paracetamol)",
+    "category": "Analgesic / Antipyretic",
+    "usual_dose": "500mg-1000mg every 4-6 hours",
+    "max_dose": "4000mg per day",
+    "side_effects": "Rare: skin rash, liver toxicity (overdose)",
+    "warnings": "Severe liver disease, avoid alcohol"
+  },
+  {
+    "name": "Brufen (Ibuprofen)",
+    "category": "NSAID / Painkiller",
+    "usual_dose": "200mg-400mg every 6-8 hours",
+    "max_dose": "2400mg-3200mg per day",
+    "side_effects": "Stomach pain, heartburn, headache",
+    "warnings": "Stomach ulcers, kidney disease, asthma"
+  },
+  {
+    "name": "Exforge (Amlodipine/Valsartan)",
+    "category": "Antihypertensive",
+    "usual_dose": "5/160mg once daily",
+    "max_dose": "10/320mg once daily",
+    "side_effects": "Dizziness, swelling in legs, headache",
+    "warnings": "Pregnancy (fetal toxicity), kidney artery stenosis"
+  },
+  {
+    "name": "Zithrone (Azithromycin)",
+    "category": "Antibiotic (Macrolide)",
+    "usual_dose": "500mg once daily for 3 days",
+    "max_dose": "500mg per day",
+    "side_effects": "Stomach upset, diarrhea, headache",
+    "warnings": "QT prolongation, liver problems"
+  },
+  {
+    "name": "Controloc (Pantoprazole)",
+    "category": "Proton Pump Inhibitor (PPI)",
+    "usual_dose": "20mg-40mg once daily before breakfast",
+    "max_dose": "240mg per day (Zollinger-Ellison)",
+    "side_effects": "Headache, diarrhea, low magnesium (long term)",
+    "warnings": "Osteoporosis risk, Vitamin B12 deficiency"
+  },
+  {
+    "name": "Plavix (Clopidogrel)",
+    "category": "Antiplatelet",
+    "usual_dose": "75mg once daily",
+    "max_dose": "75mg per day (maintenance)",
+    "side_effects": "Bleeding, bruising, stomach upset",
+    "warnings": "Active bleeding (ulcer/brain), surgery planning"
+  },
+  {
+    "name": "Lipitor (Atorvastatin)",
+    "category": "Statin (Cholesterol)",
+    "usual_dose": "10mg-20mg once daily",
+    "max_dose": "80mg per day",
+    "side_effects": "Muscle pain, liver enzyme increase",
+    "warnings": "Pregnancy, active liver disease"
+  },
+  {
+    "name": "Diamicron MR (Gliclazide)",
+    "category": "Antidiabetic (Sulfonylurea)",
+    "usual_dose": "30mg-60mg once daily",
+    "max_dose": "120mg per day",
+    "side_effects": "Hypoglycemia (low blood sugar), weight gain",
+    "warnings": "Severe liver or kidney failure"
+  },
+  {
+    "name": "Amaryl (Glimepiride)",
+    "category": "Antidiabetic (Sulfonylurea)",
+    "usual_dose": "1mg-2mg once daily",
+    "max_dose": "8mg per day",
+    "side_effects": "Hypoglycemia, dizziness, nausea",
+    "warnings": "Sulfa allergy, G6PD deficiency"
+  },
+  {
+    "name": "Forxiga (Dapagliflozin)",
+    "category": "Antidiabetic (SGLT2 inhibitor)",
+    "usual_dose": "10mg once daily",
+    "max_dose": "10mg per day",
+    "side_effects": "Urinary tract infections, dehydration",
+    "warnings": "Ketoacidosis risk, severe kidney disease"
+  },
+  {
+    "name": "Jardiance (Empagliflozin)",
+    "category": "Antidiabetic (SGLT2 inhibitor)",
+    "usual_dose": "10mg-25mg once daily",
+    "max_dose": "25mg per day",
+    "side_effects": "Genital yeast infections, increased urination",
+    "warnings": "Dehydration, risk of necrotizing fasciitis"
+  },
+  {
+    "name": "Capoten (Captopril)",
+    "category": "ACE Inhibitor (Antihypertensive)",
+    "usual_dose": "25mg twice daily",
+    "max_dose": "150mg per day",
+    "side_effects": "Dry cough, skin rash, taste change",
+    "warnings": "Pregnancy, angioedema history"
+  },
+  {
+    "name": "Natrilix SR (Indapamide)",
+    "category": "Diuretic (Antihypertensive)",
+    "usual_dose": "1.5mg once daily",
+    "max_dose": "1.5mg per day",
+    "side_effects": "Low potassium, dizziness, headache",
+    "warnings": "Sulfa allergy, severe kidney failure"
+  },
+  {
+    "name": "Lasix (Furosemide)",
+    "category": "Loop Diuretic",
+    "usual_dose": "20mg-40mg once daily",
+    "max_dose": "600mg per day (severe cases)",
+    "side_effects": "Dehydration, electrolyte imbalance, hearing loss (high doses)",
+    "warnings": "Anuria, sulfa allergy"
+  },
+  {
+    "name": "Flumox (Amoxicillin/Flucloxacillin)",
+    "category": "Antibiotic",
+    "usual_dose": "500mg-1gm every 8 hours",
+    "max_dose": "4gm per day",
+    "side_effects": "Nausea, diarrhea, skin rash",
+    "warnings": "Penicillin allergy"
+  },
+  {
+    "name": "Tavanic (Levofloxacin)",
+    "category": "Quinolone Antibiotic",
+    "usual_dose": "500mg once daily",
+    "max_dose": "750mg per day",
+    "side_effects": "Tendon rupture risk, nausea, insomnia",
+    "warnings": "Myasthenia gravis, avoid in children/pregnancy"
+  },
+  {
+    "name": "Ciprofar (Ciprofloxacin)",
+    "category": "Quinolone Antibiotic",
+    "usual_dose": "500mg twice daily",
+    "max_dose": "1500mg per day",
+    "side_effects": "Stomach upset, photosensitivity, joint pain",
+    "warnings": "Tendonitis, aortic aneurysm risk"
+  },
+  {
+    "name": "Flagyl (Metronidazole)",
+    "category": "Antiprotozoal / Antibiotic",
+    "usual_dose": "500mg three times daily",
+    "max_dose": "4gm per day",
+    "side_effects": "Metallic taste, dark urine, nausea",
+    "warnings": "Avoid alcohol (disulfiram-like reaction)"
+  },
+  {
+    "name": "Rocephin (Ceftriaxone)",
+    "category": "Cephalosporin Antibiotic",
+    "usual_dose": "1gm-2gm once daily (IM/IV)",
+    "max_dose": "4gm per day",
+    "side_effects": "Injection site pain, diarrhea",
+    "warnings": "Biliary sludge risk, neonates with calcium"
+  },
+  {
+    "name": "Cataflam (Diclofenac Potassium)",
+    "category": "NSAID / Painkiller",
+    "usual_dose": "50mg 2-3 times daily",
+    "max_dose": "150mg per day",
+    "side_effects": "Stomach pain, nausea, dizziness",
+    "warnings": "Heart disease risk, stomach ulcers"
+  },
+  {
+    "name": "Voltaren (Diclofenac Sodium)",
+    "category": "NSAID / Painkiller",
+    "usual_dose": "75mg-100mg once or twice daily",
+    "max_dose": "150mg per day",
+    "side_effects": "GI bleeding, liver enzyme increase",
+    "warnings": "Asthma, severe heart failure"
+  },
+  {
+    "name": "Nexium (Esomeprazole)",
+    "category": "PPI (Stomach acid)",
+    "usual_dose": "20mg-40mg once daily",
+    "max_dose": "80mg twice daily (severe cases)",
+    "side_effects": "Headache, constipation, dry mouth",
+    "warnings": "Long-term use risk of kidney disease"
+  },
+  {
+    "name": "Antodine (Famotidine)",
+    "category": "H2 Blocker (Stomach acid)",
+    "usual_dose": "20mg-40mg once or twice daily",
+    "max_dose": "80mg per day",
+    "side_effects": "Dizziness, headache, constipation",
+    "warnings": "Kidney impairment"
+  },
+  {
+    "name": "Librax (Chlordiazepoxide/Clidinium)",
+    "category": "Antispasmodic / Anxiolytic",
+    "usual_dose": "1-2 capsules 3-4 times daily",
+    "max_dose": "8 capsules per day",
+    "side_effects": "Drowsiness, dry mouth, blurred vision",
+    "warnings": "Glaucoma, benign prostatic hyperplasia"
+  },
+  {
+    "name": "Zyrtec (Cetirizine)",
+    "category": "Antihistamine",
+    "usual_dose": "10mg once daily",
+    "max_dose": "10mg per day",
+    "side_effects": "Drowsiness (minor), dry mouth, fatigue",
+    "warnings": "Kidney failure"
+  },
+  {
+    "name": "Telfast (Fexofenadine)",
+    "category": "Antihistamine",
+    "usual_dose": "120mg-180mg once daily",
+    "max_dose": "180mg per day",
+    "side_effects": "Headache, drowsiness, nausea",
+    "warnings": "Avoid fruit juices within 2 hours"
+  },
+  {
+    "name": "Ventolin (Salbutamol)",
+    "category": "Bronchodilator",
+    "usual_dose": "1-2 puffs every 4-6 hours as needed",
+    "max_dose": "8 puffs per day",
+    "side_effects": "Tremors, fast heart rate, headache",
+    "warnings": "Heart disease, hyperthyroidism"
+  },
+  {
+    "name": "Crestor (Rosuvastatin)",
+    "category": "Statin (Cholesterol)",
+    "usual_dose": "5mg-10mg once daily",
+    "max_dose": "40mg per day",
+    "side_effects": "Muscle aches, weakness, headache",
+    "warnings": "Liver disease, heavy alcohol use"
+  },
+  {
+    "name": "Neurontin (Gabapentin)",
+    "category": "Anticonvulsant / Nerve pain",
+    "usual_dose": "300mg three times daily",
+    "max_dose": "3600mg per day",
+    "side_effects": "Dizziness, drowsiness, swelling",
+    "warnings": "Suicidal thoughts risk, kidney disease"
+  },
+  {
+    "name": "Euthyrox (Levothyroxine)",
+    "category": "Thyroid Hormone",
+    "usual_dose": "25mcg-100mcg once daily (on empty stomach)",
+    "max_dose": "200mcg per day",
+    "side_effects": "Palpitations, weight loss, insomnia (overdose)",
+    "warnings": "Adrenal insufficiency, heart disease"
+  },
+  {
+    "name": "Aldomet (Methyldopa)",
+    "category": "Antihypertensive",
+    "usual_dose": "250mg 2-3 times daily",
+    "max_dose": "3000mg per day",
+    "side_effects": "Drowsiness, dry mouth, swelling",
+    "warnings": "Liver disease, safe in pregnancy"
+  },
+  {
+    "name": "Zestril (Lisinopril)",
+    "category": "ACE Inhibitor",
+    "usual_dose": "10mg once daily",
+    "max_dose": "80mg per day",
+    "side_effects": "Cough, dizziness, high potassium",
+    "warnings": "Pregnancy, angioedema"
+  },
+  {
+    "name": "Aprovel (Irbesartan)",
+    "category": "ARB (Antihypertensive)",
+    "usual_dose": "150mg-300mg once daily",
+    "max_dose": "300mg per day",
+    "side_effects": "Dizziness, fatigue, low blood pressure",
+    "warnings": "Pregnancy, kidney artery disease"
+  },
+  {
+    "name": "Atacand (Candesartan)",
+    "category": "ARB (Antihypertensive)",
+    "usual_dose": "8mg-16mg once daily",
+    "max_dose": "32mg per day",
+    "side_effects": "Back pain, dizziness, respiratory infection",
+    "warnings": "Pregnancy"
+  },
+  {
+    "name": "Dalacin C (Clindamycin)",
+    "category": "Antibiotic",
+    "usual_dose": "150mg-450mg every 6 hours",
+    "max_dose": "1800mg per day",
+    "side_effects": "Severe diarrhea (C. diff risk), nausea",
+    "warnings": "Colitis history"
+  },
+  {
+    "name": "Janumet (Sitagliptin/Metformin)",
+    "category": "Antidiabetic",
+    "usual_dose": "50/500mg or 50/1000mg twice daily",
+    "max_dose": "100/2000mg per day",
+    "side_effects": "Stomach upset, upper respiratory infection",
+    "warnings": "Pancreatitis risk, kidney disease"
+  },
+  {
+    "name": "Celebrex (Celecoxib)",
+    "category": "NSAID (COX-2 Inhibitor)",
+    "usual_dose": "100mg-200mg daily",
+    "max_dose": "400mg per day",
+    "side_effects": "Stomach pain, dizziness, swelling",
+    "warnings": "Heart disease, sulfa allergy"
+  },
+  {
+    "name": "Gaviscon (Sodium Alginate)",
+    "category": "Antacid / Reflux",
+    "usual_dose": "10-20ml after meals and at bedtime",
+    "max_dose": "80ml per day",
+    "side_effects": "Constipation, bloating",
+    "warnings": "High sodium content"
+  },
+  {
+    "name": "Claritine (Loratadine)",
+    "category": "Antihistamine",
+    "usual_dose": "10mg once daily",
+    "max_dose": "10mg per day",
+    "side_effects": "Headache, dry mouth, drowsiness (rare)",
+    "warnings": "Liver disease"
+  },
+  {
+    "name": "Foradil (Formoterol)",
+    "category": "LABA (Bronchodilator)",
+    "usual_dose": "12mcg twice daily (inhalation)",
+    "max_dose": "24mcg per day",
+    "side_effects": "Tremors, palpitations, headache",
+    "warnings": "Do not use as rescue inhaler"
+  },
+  {
+    "name": "Victoza (Liraglutide)",
+    "category": "Antidiabetic (GLP-1)",
+    "usual_dose": "0.6mg-1.8mg once daily (injection)",
+    "max_dose": "1.8mg per day",
+    "side_effects": "Nausea, diarrhea, vomiting",
+    "warnings": "Thyroid cancer risk, pancreatitis"
+  },
+  {
+    "name": "Actos (Pioglitazone)",
+    "category": "Antidiabetic",
+    "usual_dose": "15mg-30mg once daily",
+    "max_dose": "45mg per day",
+    "side_effects": "Weight gain, swelling, risk of fractures",
+    "warnings": "Heart failure, bladder cancer risk"
+  },
+  {
+    "name": "Cephaxin (Cephalexin)",
+    "category": "Cephalosporin Antibiotic",
+    "usual_dose": "250mg-500mg every 6 hours",
+    "max_dose": "4gm per day",
+    "side_effects": "Nausea, diarrhea, skin rash",
+    "warnings": "Penicillin allergy (cross-sensitivity)"
+  },
+  {
+    "name": "Mixtard 30/70 (Insulin)",
+    "category": "Insulin",
+    "usual_dose": "Individualized dosage",
+    "max_dose": "No specific max (titrated)",
+    "side_effects": "Hypoglycemia, weight gain, injection site reactions",
+    "warnings": "Monitor blood sugar closely"
+  },
+  {
+    "name": "Cardilol (Carvedilol)",
+    "category": "Beta-blocker",
+    "usual_dose": "6.25mg-25mg twice daily",
+    "max_dose": "100mg per day",
+    "side_effects": "Dizziness, fatigue, low blood pressure",
+    "warnings": "Asthma, heart block"
+  },
+  {
+    "name": "Curam (Amoxicillin/Clavulanate)",
+    "category": "Antibiotic",
+    "usual_dose": "625mg-1gm twice daily",
+    "max_dose": "2gm per day",
+    "side_effects": "Diarrhea, nausea, thrush",
+    "warnings": "Penicillin allergy"
+  }
+]
